@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Nama Kamu</title>
+<style>
+  :root { --biru:#1d4ed8; --merah:#dc2626; --ungu:#7c3aed; --gelap:#14123a; --terang:#f3f4ff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:"Trebuchet MS",Verdana,sans-serif; background:var(--gelap); color:var(--terang); line-height:1.6; }
+  .sirine { height:12px; background:linear-gradient(90deg,var(--biru) 0 33%,var(--ungu) 33% 66%,var(--merah) 66%); animation:kedip 1.2s steps(2) infinite; }
+  @keyframes kedip { 50% { filter:brightness(1.7); } }
+  @media (prefers-reduced-motion:reduce) { .sirine { animation:none; } }
+  nav { display:flex; justify-content:center; gap:18px; padding:14px; flex-wrap:wrap; }
+  nav a { color:var(--terang); text-decoration:none; font-weight:bold; }
+  header { text-align:center; padding:40px 20px; background:linear-gradient(135deg,var(--biru),var(--ungu),var(--merah)); }
+  .lencana { width:130px; height:150px; margin:0 auto 18px; display:grid; place-items:center; font-size:64px; background:var(--terang); clip-path:polygon(50% 0,100% 15%,92% 72%,50% 100%,8% 72%,0 15%); }
+  h1 { font-size:2rem; }
+  section { max-width:640px; margin:0 auto; padding:32px 20px; }
+  h2 { border-left:8px solid var(--merah); padding-left:12px; margin-bottom:16px; }
+  .kartu { background:#221f55; border-top:4px solid var(--biru); border-radius:8px; padding:16px; margin-bottom:12px; }
+  .garis { height:22px; background:repeating-linear-gradient(45deg,var(--biru) 0 20px,var(--merah) 20px 40px,var(--ungu) 40px 60px); }
+  .tombol { display:inline-block; background:var(--merah); color:#fff; padding:12px 22px; border-radius:6px; text-decoration:none; font-weight:bold; }
+  footer { text-align:center; padding:20px; font-size:.9rem; }
+</style>
+</head>
+<body>
+  <div class="sirine"></div>
+  <nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#kemampuan">Kemampuan</a>
+    <a href="#bestie">Best Friend</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <header>
+    <div class="lencana"></div>
+    <h1>Nama Kamu</h1>
+    <p>Siap bertugas, siap berkarya!</p>
+  </header>
+  <div class="garis"></div>
+
+  <section id="tentang">
+    <h2>Tentang aku</h2>
+    <p class="kartu">Halo! Aku Nama Kamu, tinggal di Kota Kamu. Aku suka hal-hal tentang polisi dan ingin terus belajar.</p>
+  </section>
+
+  <section id="kemampuan">
+    <h2>Kemampuan</h2>
+    <div class="kartu">Disiplin dan tepat waktu</div>
+    <div class="kartu">Kerja sama tim</div>
+    <div class="kartu">Berani dan bertanggung jawab</div>
+  </section>
+
+  <section id="bestie">
+    <h2>Best friend</h2>
+    <div class="kartu">Nama teman 1</div>
+    <div class="kartu">Nama teman 2</div>
+    <div class="kartu">Nama teman 3</div>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <a class="tombol" href="mailto:emailkamu@contoh.com">Kirim email</a>
+  </section>
+
+  <div class="garis"></div>
+  <footer>Dibuat oleh Nama Kamu, 2026</footer>
+</body>
+</html>
